@@ -17,7 +17,6 @@ store = {
     },
   },
   reviews: {
-    // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
         reviewData,
@@ -28,7 +27,6 @@ store = {
       },
       optionalOrderedList: [],
     },
-    // When on the user's reviews, use the user slice.
     user: {
       [reviewId]: {
         reviewData,
